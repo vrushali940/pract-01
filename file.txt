@@ -1,1 +1,2 @@
 welcome
+this is a git practical.
